@@ -1,4 +1,4 @@
-# The Sttreet of Crocodiles
+# The Street of Crocodiles
 
 [Version 1](https://leemcc123.github.io/crocodiles/)
 
