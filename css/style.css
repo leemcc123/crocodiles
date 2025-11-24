@@ -1,5 +1,5 @@
 body{
-    background: #d5c096;
+    background: #fafafa;
     color: #000000;
     font-family: "Averia Serif Libre", serif;
 
@@ -41,5 +41,74 @@ blockquote {
     font-style: italic;
     hanging-punctuation: first;
     text-indent: -0.6rem;
+
+}
+/*--styling links --*/
+a{
+    color:#7a52c9;
+    font-weight: 600
+
+}
+a:hover {
+    color: cyan;
+}
+/*-- navigation --*/
+.responsivenav{
+    background: #dda572;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center; 
+}
+#logo {
+    font-size: 2rem;
+    color:rgb(0, 0, 0);
+    font-family:"Averia Serif Libre";
+    font-weight: 600;
+    padding-left: 35px;
+
+}
+nav{
+    display: flex;
+    padding: 1.5 rem 0;
+
+}
+nav ul{
+    text-align: right;
+    text-transform:uppercase;
+    letter-spacing: 1px;
+    list-style-type: none;
+    padding-right: 70px;
+}
+nav ul li{
+    display: inline;
+    margin: 5px;
+}
+nav a {
+    border-bottom: none;
+    color: aliceblue;
+    padding: 10px;
+
+}
+nav a:hover {
+    color: rgb(35, 176, 176);
+    transition: all 0.3 ease-in-out;
+}
+
+/*--styling the footer --*/
+footer{
+    background: #845211;
+    color: aliceblue
+    text-align: center;
+    font-size: 0.8rem;
+    padding: 3rem 0;
+}
+footer a{
+    color:gold;
+    
+}
+.light{
+    background: #7a52c9;
+    padding: 3rem 0;
 
 }
